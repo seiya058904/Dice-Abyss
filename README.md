@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://seiya058904.github.io/Dice-Abyss/">
+    <img width="960" src="docs/readme-banner.svg" alt="Dice Abyss — A gilded die falls down a twisting shaft of dungeon floors." />
+  </a>
+</p>
+
 <h1 align="center">🎲 DICE ABYSS</h1>
 
 <p align="center">
@@ -24,13 +30,6 @@
 <p align="center">
   <sub>VERSION 5.27.3 &nbsp;·&nbsp; DESKTOP WEB &nbsp;·&nbsp; MANUAL DICE COMBAT &nbsp;·&nbsp; LOCAL SAVES</sub>
 </p>
-
-<p align="center">
-  <a href="https://seiya058904.github.io/Dice-Abyss/">
-    <img width="960" src="docs/readme-banner.svg" alt="Dice Abyss — original dark-fantasy banner with a gilded six-sided die and the words Roll Your Fate" />
-  </a>
-</p>
-
 
 ## ✨ Current Release · V5.27.3
 
